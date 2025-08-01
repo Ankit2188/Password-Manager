@@ -1,0 +1,31 @@
+import React from 'react'
+
+const Navbar = () => {
+  return (
+    <nav className='bg-slate-700 text-white  mycontainer'>
+      <div className="mycontainer flex justify-between items-center px-4 h-14">
+
+        <div className='logo font-bold text-white text-2xl'>
+          <span className='text-green-500'>&lt;</span>
+          Pass
+          <span className='text-green-500'>OP/&gt;</span>
+        </div>
+        <ul>
+          <li className='flex gap-4'>
+            <a className='hover:font-bold' href='/'>Home</a>
+            <a className='hover:font-bold' href='#'>About</a>
+            <a className='hover:font-bold' href='#'>Contact</a>
+          </li>
+        </ul>
+
+        <button className='flex bg-green-800 rounded-md gap-1 px-1 justify-center items-center' >
+          <img src="images/github.svg" alt="" />Github
+        </button>
+
+      </div>
+    </nav>
+
+  )
+}
+
+export default Navbar
